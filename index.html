@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoVida: pequeñas acciones para un consumo más responsable.">
+  <title>EcoVida | Vive de forma sostenible</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="EcoVida, inicio">
+      <span class="brand-mark">✳</span><span>eco<span class="brand-light">vida</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Navegación principal">
+      <a class="nav-link active" href="#inicio">Inicio</a>
+      <a class="nav-link" href="#consejos">Consejos</a>
+      <a class="nav-link" href="#calculadora">Mi impacto</a>
+    </nav>
+    <a class="header-cta" href="#calculadora">Empieza hoy <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> UN FUTURO MÁS CONSCIENTE</div>
+        <h1>Pequeños cambios.<br><em>Gran impacto.</em></h1>
+        <p class="hero-text">El planeta no necesita que lo salvemos en un día. Necesita que tomemos mejores decisiones, todos los días.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#consejos">Descubre cómo <span>→</span></a>
+          <a class="text-link" href="#calculadora">Calcula tu impacto <span>↗</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>🌿</span><span>♻️</span><span>🌎</span></div>
+          <p><strong>Empieza con una acción</strong><br><small>Cada hábito cuenta.</small></p>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-glow"></div>
+        <div class="art-card art-card-top"><span class="mini-icon">☀</span><span>Vivir mejor, consumiendo menos.</span></div>
+        <div class="planet">
+          <div class="planet-land land-one"></div><div class="planet-land land-two"></div>
+          <div class="planet-leaf">✦</div>
+        </div>
+        <div class="art-card art-card-bottom"><span class="stat-number">12</span><span><strong>ODS 12</strong><br><small>Consumo responsable</small></span></div>
+        <span class="floating-leaf leaf-a">✿</span><span class="floating-leaf leaf-b">✦</span>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><span class="scroll-line"></span><span>DESLIZA PARA EXPLORAR</span></div>
+    </section>
+
+    <section class="intro section" aria-labelledby="intro-title">
+      <div class="section-kicker">EL CAMBIO EMPIEZA CONTIGO</div>
+      <div class="intro-grid">
+        <h2 id="intro-title">Un planeta sano<br>es una <em>decisión diaria.</em></h2>
+        <div class="intro-copy"><p>EcoVida es una guía práctica para incorporar hábitos sostenibles a tu rutina. No se trata de hacerlo todo perfecto, sino de elegir mejor cuando está en nuestras manos.</p><a class="text-link" href="#consejos">Conoce los hábitos <span>→</span></a></div>
+      </div>
+      <div class="ods-strip">
+        <div class="ods-icon">12</div>
+        <div><strong>Objetivo de Desarrollo Sostenible 12</strong><p>Garantizar modalidades de consumo y producción sostenibles.</p></div>
+        <span class="ods-arrow">↗</span>
+      </div>
+    </section>
+
+    <section class="tips section" id="consejos">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">IDEAS QUE SÍ PUEDES APLICAR</div><h2>Hazlo simple.<br><em>Hazlo sostenible.</em></h2></div>
+        <p>Acciones pequeñas que, repetidas en el tiempo, ayudan a reducir nuestro impacto.</p>
+      </div>
+      <div class="tip-grid">
+        <article class="tip-card reveal"><div class="tip-top"><span class="tip-icon">♻</span><span class="tip-index">01</span></div><h3>Reduce y reutiliza</h3><p>Antes de comprar algo nuevo, piensa si puedes reparar, reutilizar o compartir lo que ya tienes.</p><div class="tip-tag">MENOS RESIDUOS</div></article>
+        <article class="tip-card tip-card-dark reveal"><div class="tip-top"><span class="tip-icon">🥬</span><span class="tip-index">02</span></div><h3>Consume local</h3><p>Elige productos de temporada y apoya a productores de tu comunidad. Compra solo lo que necesitas.</p><div class="tip-tag">COMPRA CONSCIENTE</div></article>
+        <article class="tip-card reveal"><div class="tip-top"><span class="tip-icon">💧</span><span class="tip-index">03</span></div><h3>Cuida los recursos</h3><p>Cierra el grifo mientras no lo uses, aprovecha la luz natural y evita el desperdicio de energía.</p><div class="tip-tag">AHORRO DE RECURSOS</div></article>
+      </div>
+      <div class="quote-band"><span class="quote-mark">“</span><p>La sostenibilidad no es una meta lejana; es la suma de nuestras decisiones cotidianas.</p><span class="quote-leaf">✳</span></div>
+    </section>
+
+    <section class="calculator section" id="calculadora">
+      <div class="calculator-intro reveal">
+        <div class="section-kicker">TU PRÓXIMO PASO</div>
+        <h2>¿Qué tan sostenible<br>es tu <em>rutina?</em></h2>
+        <p>Responde estas preguntas rápidas y descubre cuántos hábitos positivos ya forman parte de tu día.</p>
+        <div class="calculator-note"><span>✦</span> No es un diagnóstico ambiental. Es una invitación a mejorar.</div>
+      </div>
+      <div class="quiz-card reveal">
+        <div class="quiz-head"><span>TEST DE HÁBITOS</span><span id="questionCount">01 / 04</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div id="quizContent">
+          <h3 id="questionTitle">¿Llevas una botella reutilizable?</h3>
+          <p id="questionHint">Así puedes evitar comprar botellas de plástico de un solo uso.</p>
+          <div class="answer-list" id="answerList">
+            <button class="answer" data-score="1">Sí, casi siempre <span>↗</span></button>
+            <button class="answer" data-score="0">Todavía no <span>↗</span></button>
+          </div>
+        </div>
+        <div class="quiz-result hidden" id="quizResult" aria-live="polite">
+          <div class="result-icon">🌱</div><div class="result-score" id="resultScore">3 de 4</div><h3 id="resultTitle">¡Vas por buen camino!</h3><p id="resultText">Tus decisiones cuentan. Elige un hábito nuevo para esta semana.</p>
+          <button class="button button-primary" id="restartQuiz">Volver a intentarlo <span>↻</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section">
+      <div class="final-cta-inner"><div><div class="section-kicker">EL FUTURO SE CONSTRUYE HOY</div><h2>Tu siguiente elección<br>puede hacer la <em>diferencia.</em></h2></div><a class="button button-light" href="#inicio">Volver al inicio ↑</a><span class="cta-spark">✳</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">✳</span><span>eco<span class="brand-light">vida</span></span></a><p>Pequeñas acciones para un mundo mejor.</p><span>Proyecto académico · ODS 12 · 2026</span></footer>
+</body>
+</html>
